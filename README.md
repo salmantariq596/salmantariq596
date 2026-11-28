@@ -2,6 +2,10 @@
 
 **Data engineer** in Pakistan, open to remote and Gulf roles.
 
+[![Hire me on Upwork](https://img.shields.io/badge/Hire_me_on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~014e897f0f6ed64d53) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmantariq596) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-ff6a1a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://salmantariq596.github.io) [![CV](https://img.shields.io/badge/CV-Download-111111?style=for-the-badge&logo=readthedocs&logoColor=white)](https://salmantariq596.github.io/cv/Salman_Tariq_CV_Data_Engineer.pdf)
+
+⭐ **5.0 on Upwork** · 100% Job Success · ID verified
+
 I build data warehouses and pipelines that people can trust: dbt and Snowflake for analytics, Databricks and PySpark for lakehouses, Python for getting data off the web, and PHP/Laravel for the APIs around it. Every project below has tests that run on each push, and the numbers in it come from real runs.
 
 ### ⭐ Featured projects
@@ -36,4 +40,4 @@ A lakehouse that turns official Dubai Land Department records, **1.38 million sa
 - **Full Stack Engineer, SoftwareSystem** (2023 – 2025): mobile-banking API in PHP with VTPass, Paystack and core-banking integrations
 
 ### 📫 Find me
-[Portfolio](https://salmantariq596.github.io) · [LinkedIn](https://www.linkedin.com/in/salmantariq596)
+**[Hire me on Upwork](https://www.upwork.com/freelancers/~014e897f0f6ed64d53)** for freelance work · [LinkedIn](https://www.linkedin.com/in/salmantariq596) for full-time roles · [Portfolio](https://salmantariq596.github.io)
