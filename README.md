@@ -6,7 +6,7 @@
 
 ⭐ **5.0 on Upwork** · 100% Job Success · ID verified
 
-I build data warehouses and pipelines that people can trust: dbt and Snowflake for analytics, Databricks and PySpark for lakehouses, Python for getting data off the web, and PHP/Laravel for the APIs around it. Every project below has tests that run on each push, and the numbers in it come from real runs.
+I build data warehouses and pipelines that people can trust: dbt and Snowflake for analytics, Databricks and PySpark for lakehouses, Python for getting data off the web, Kafka and Debezium for change data capture, and Docker on Azure Kubernetes Service for deployment. Every project below has tests that run on each push, and the numbers in it come from real runs.
 
 ### ⭐ Featured projects
 
@@ -21,11 +21,12 @@ A lakehouse that turns official Dubai Land Department records, **1.38 million sa
 [![Dubai property market dashboard](https://raw.githubusercontent.com/salmantariq596/dubai-property-data-platform/main/docs/img/dashboard-market-overview.png)](https://github.com/salmantariq596/dubai-property-data-platform)
 
 ### 🔧 What I work with
-`Python` `SQL` `PHP` · `dbt` `Snowflake` `Databricks` `PySpark` `Delta Lake` `DuckDB` · `Dagster` `Airflow` `dlt` · `Power BI` `Lightdash` `MetricFlow` · `PostgreSQL` `MySQL` `SQL Server` · `FastAPI` `Laravel` `Playwright` · `Docker` `GitHub Actions` `Terraform` `pytest`
+`Python` `SQL` `PHP` · `dbt` `Snowflake` `Databricks` `PySpark` `Delta Lake` `DuckDB` · `Dagster` `Airflow` `dlt` · `Power BI` `Lightdash` `MetricFlow` · `PostgreSQL` `MySQL` `SQL Server` · `FastAPI` `Laravel` `Playwright` · `Kafka` `Debezium` · `Azure (AKS, Container Registry, Blob Storage)` `Docker` `Kubernetes` `GitHub Actions` `Terraform` `pytest`
 
 ### 📌 More projects
 | Project | What it is |
 |---|---|
+| [banking-cdc-pipeline](https://github.com/salmantariq596/banking-cdc-pipeline) | SQL Server CDC with Debezium, Kafka and Schema Registry into PySpark and a dbt warehouse, with four layers of reconciliation back to the source |
 | [real-estate-scraping-platform](https://github.com/salmantariq596/real-estate-scraping-platform) | Client project: FastAPI + PostgreSQL platform with async workers, Playwright fallback, rotating proxies and 78 tests |
 | [python-scrapers](https://github.com/salmantariq596/python-scrapers) | Resumable Playwright scrapers: Alibaba products and a financial regulator's licensee register (5 parallel workers → Excel) |
 | [weather-data-pipeline](https://github.com/salmantariq596/weather-data-pipeline) | Airflow + dbt + PostgreSQL pipeline with Redis dedup, quality scoring and Grafana |
@@ -36,7 +37,7 @@ A lakehouse that turns official Dubai Land Department records, **1.38 million sa
 | [android-apps](https://github.com/salmantariq596/android-apps) | Task manager (Room), Lost & Found (Google Maps), unit converter (Kotlin) |
 
 ### 💼 Experience
-- **Freelance Software Engineer** (2025 – now): scraping and ETL platforms, Chrome extensions, POS deployments for local retailers
+- **Data Engineer, Freelance** (2025 – now): scraping and ETL platforms, including a Pincali.com property pipeline with about 500K listings collected; 5.0 rating on Upwork
 - **Full Stack Engineer, SoftwareSystem** (2023 – 2025): mobile-banking API in PHP with VTPass, Paystack and core-banking integrations
 
 ### 📫 Find me
